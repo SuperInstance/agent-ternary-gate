@@ -1,4 +1,5 @@
 [package]
+repository = "https://github.com/SuperInstance/agent-ternary-gate"
 name = "agent-ternary-gate"
 version = "0.1.0"
 edition = "2024"
